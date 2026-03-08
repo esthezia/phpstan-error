@@ -1,0 +1,14 @@
+parameters:
+    parallel:
+        maximumNumberOfProcesses: 1
+    excludePaths:
+        analyse:
+            - vendor
+
+    level: 10
+
+    scanFiles:
+        - index.php
+
+    dynamicConstantNames:
+        - ENV

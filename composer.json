@@ -1,0 +1,16 @@
+{
+    "name": "esthezia/mytest",
+    "version": "1",
+    "require": {
+        "phpstan/phpstan": "^2"
+    },
+    "config": {
+        "preferred-install": "dist",
+        "optimize-autoloader": true,
+        "audit": {
+            "abandoned": "ignore"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
